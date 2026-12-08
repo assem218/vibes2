@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Savor — Good food, shared</title>
+  <meta name="description" content="Discover seasonal dishes and local ingredients with Savor.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Savor home"><span class="brand-mark">S</span><span>Savor</span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a class="active" href="#menu">Menu</a><a href="#story">Our story</a><a href="#journal">Journal</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" type="button" aria-label="Search" id="searchButton">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4 4"></path></svg>
+      </button>
+      <button class="cart-button" type="button" aria-label="Shopping bag">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"></path><path d="M9 9V6a3 3 0 016 0v3"></path></svg>
+        <span>Cart</span><b id="cartCount">0</b>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="menu">
+      <div class="hero-copy">
+        <p class="eyebrow">Fresh from the kitchen</p>
+        <h1>Food that feels<br><em>like home.</em></h1>
+        <p class="hero-description">Thoughtful plates made from local ingredients, honest flavors, and a little everyday magic.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#dishes">Explore menu <span aria-hidden="true">→</span></a>
+          <a class="text-link" href="#story">Meet our cooks</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-arch">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85" alt="A colorful seasonal vegetable bowl">
+        </div>
+        <div class="fresh-badge"><span>FRESH</span><strong>every day</strong></div>
+        <div class="ingredient-card ingredient-card-one"><span class="ingredient-dot tomato"></span><span>Vine tomatoes</span></div>
+        <div class="ingredient-card ingredient-card-two"><span class="ingredient-dot green"></span><span>Garden herbs</span></div>
+      </div>
+    </section>
+
+    <section class="menu-section" id="dishes">
+      <div class="section-heading">
+        <div><p class="eyebrow">On our table</p><h2>Seasonal favorites</h2></div>
+        <div class="filters" aria-label="Menu filters">
+          <button class="filter active" type="button" data-filter="all">All</button>
+          <button class="filter" type="button" data-filter="mains">Mains</button>
+          <button class="filter" type="button" data-filter="bowls">Bowls</button>
+          <button class="filter" type="button" data-filter="sweets">Sweets</button>
+        </div>
+      </div>
+      <div class="dish-grid">
+        <article class="dish-card" data-category="bowls">
+          <div class="dish-image">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=85" alt="Green goddess grain bowl">
+            <button class="add-button" type="button" aria-label="Add Green goddess bowl" data-dish="Green goddess bowl">+</button>
+          </div>
+          <div class="dish-info"><div><p class="dish-type">Bright & fresh</p><h3>Green goddess bowl</h3></div><strong>$14</strong></div>
+        </article>
+        <article class="dish-card" data-category="mains">
+          <div class="dish-image">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=85" alt="Garden flatbread">
+            <button class="add-button" type="button" aria-label="Add Garden flatbread" data-dish="Garden flatbread">+</button>
+          </div>
+          <div class="dish-info"><div><p class="dish-type">From the oven</p><h3>Garden flatbread</h3></div><strong>$16</strong></div>
+        </article>
+        <article class="dish-card" data-category="mains">
+          <div class="dish-image">
+            <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=700&q=85" alt="Silky herb pasta">
+            <button class="add-button" type="button" aria-label="Add Silky herb pasta" data-dish="Silky herb pasta">+</button>
+          </div>
+          <div class="dish-info"><div><p class="dish-type">Comforting classic</p><h3>Silky herb pasta</h3></div><strong>$18</strong></div>
+        </article>
+        <article class="dish-card" data-category="sweets">
+          <div class="dish-image">
+            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=700&q=85" alt="Honey glazed citrus cake">
+            <button class="add-button" type="button" aria-label="Add Citrus honey cake" data-dish="Citrus honey cake">+</button>
+          </div>
+          <div class="dish-info"><div><p class="dish-type">Sweet finish</p><h3>Citrus honey cake</h3></div><strong>$9</strong></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="story-section" id="story">
+      <div class="story-image">
+        <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=900&q=85" alt="Cooks preparing fresh ingredients in a kitchen">
+      </div>
+      <div class="story-copy">
+        <p class="eyebrow">Our philosophy</p>
+        <h2>Simple ingredients.<br>Unexpected joy.</h2>
+        <p>We cook with the seasons, work with nearby growers, and believe the best meals bring people closer together.</p>
+        <a class="text-link" href="#journal">Read our story <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <div class="search-overlay" id="searchOverlay" aria-hidden="true">
+    <button class="search-close" type="button" id="searchClose" aria-label="Close search">×</button>
+    <form class="search-form"><label for="searchInput">What are you craving?</label><input id="searchInput" type="search" placeholder="Try “pasta”"></form>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const filterButtons = document.querySelectorAll('.filter');
+    const dishCards = document.querySelectorAll('.dish-card');
+    const cartCount = document.getElementById('cartCount');
+    const toast = document.getElementById('toast');
+    let count = 0;
+
+    filterButtons.forEach((button) => {
+      button.addEventListener('click', () => {
+        filterButtons.forEach((item) => item.classList.remove('active'));
+        button.classList.add('active');
+        const filter = button.dataset.filter;
+        dishCards.forEach((card) => card.hidden = filter !== 'all' && card.dataset.category !== filter);
+      });
+    });
+
+    document.querySelectorAll('.add-button').forEach((button) => {
+      button.addEventListener('click', () => {
+        count += 1;
+        cartCount.textContent = count;
+        toast.textContent = `${button.dataset.dish} added to your bag`;
+        toast.classList.add('show');
+        window.clearTimeout(window.toastTimer);
+        window.toastTimer = window.setTimeout(() => toast.classList.remove('show'), 2200);
+      });
+    });
+
+    const searchOverlay = document.getElementById('searchOverlay');
+    document.getElementById('searchButton').addEventListener('click', () => {
+      searchOverlay.classList.add('open');
+      searchOverlay.setAttribute('aria-hidden', 'false');
+      document.getElementById('searchInput').focus();
+    });
+    document.getElementById('searchClose').addEventListener('click', () => {
+      searchOverlay.classList.remove('open');
+      searchOverlay.setAttribute('aria-hidden', 'true');
+    });
+  </script>
+</body>
+</html>
